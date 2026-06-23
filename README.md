@@ -16,11 +16,14 @@ I design and ship MCP servers, data pipelines, and fullstack platforms — from 
 | [`video-tools-mcp`](https://github.com/ZZtopBR/video-tools-mcp) | Video processing — transcription, cutting, metadata | Python, Whisper, FFmpeg |
 | [`github-extended-mcp`](https://github.com/ZZtopBR/github-extended-mcp) | GitHub API gaps — gists, starring, profile, notifications | Python, FastMCP |
 
-**Gists** — Standalone tools and patterns:
+**Gists** — Standalone tools, patterns, and guides:
 
 | Gist | Description |
 |------|-------------|
 | [`instagram-dm-mcp`](https://gist.github.com/ZZtopBR/d11c6c806954e7d14bdad539ac27c507) | Instagram DM server — FastMCP rewrite with lazy login and session auth |
+| [`mcp-server-hardening-guide`](https://gist.github.com/ZZtopBR/82553d609aa98369e414d9d4accf7734) | Production hardening checklist for MCP servers — 9 lessons from 25+ MCPs |
+| [`claude-desktop-config-template`](https://gist.github.com/ZZtopBR/5a739c65625dde43855bdadcecde1ca6) | Multi-MCP configuration template — 12+ server patterns |
+| [`playwright-pdf-recipes`](https://gist.github.com/ZZtopBR/a385514fd78681af8f692d098948870c) | HTML→PDF recipes — CSS page breaks, Mermaid.js, phone mockups, batch conversion |
 
 ---
 
