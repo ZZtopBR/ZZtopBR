@@ -16,7 +16,13 @@ I design and ship MCP servers, data pipelines, and fullstack platforms — from 
 | [`video-tools-mcp`](https://github.com/ZZtopBR/video-tools-mcp) | Video processing — transcription, cutting, metadata | Python, Whisper, FFmpeg |
 | [`github-extended-mcp`](https://github.com/ZZtopBR/github-extended-mcp) | GitHub API gaps — gists, starring, profile, notifications | Python, FastMCP |
 
-**Gists** — Standalone tools, patterns, and guides:
+**Standalone Tools** — Production utilities:
+
+| Repo | What it does | Stack |
+|------|-------------|-------|
+| [`html-to-pdf-pipeline`](https://github.com/ZZtopBR/html-to-pdf-pipeline) | Pixel-perfect HTML→PDF with CSS page breaks, Mermaid.js, batch mode | Python, Playwright |
+
+**Gists** — Patterns and guides:
 
 | Gist | Description |
 |------|-------------|
