@@ -41,6 +41,7 @@ Products in real use. The code is private; each one is described here.
 | Repo | What it does | Stack |
 |------|-------------|-------|
 | [`html-to-pdf-pipeline`](https://github.com/ZZtopBR/html-to-pdf-pipeline) | Pixel-perfect HTML→PDF with CSS page breaks, Mermaid.js, batch mode | Python, Playwright |
+| [`figma-mapper`](https://github.com/ZZtopBR/figma-mapper) | Desktop app: Figma file → one JSON per page (screens, classified texts, prototype links) for AI spec-vs-design review | Python, PyQt6, Figma REST API |
 
 **Gists**: patterns and guides:
 
