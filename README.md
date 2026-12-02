@@ -1,35 +1,56 @@
 ## Hi, I'm Luciano 👋
 
-**AI-Native Product Architect** building operational tooling that bridges AI models with real-world workflows.
+**AI Solutions Architect & Full-Stack Product Engineer** at [TrustForge Solutions](https://t-forge.net), my own firm.
 
-I design and ship MCP servers, data pipelines, and fullstack platforms — from product specification to production deployment. My work sits at the intersection of product architecture, AI integration, and hands-on engineering.
+I build AI-native software end to end: specification, architecture, code, tests and the app in real use. Companies contract consulting and delivery through TrustForge, and it is where I build my own products with AI agents.
 
 ---
 
-### 🔧 What I Build
+### 📂 Case studies
 
-**MCP Servers** — Extending Claude Desktop and Claude Code with custom integrations:
+Products in real use. The code is private; each one is described here.
+
+| Project | What it does | Stack |
+|------|-------------|-------|
+| **Crystal Ball** | One mobile hub for the whole job search: messages in both directions, applications tracked stage by stage, email outcomes sorted automatically, push alerts and deadline reminders. | Flutter, Firebase (Auth, Firestore, Cloud Messaging), Python |
+| **LinkedIn Explorer** | One career source for LinkedIn and job portals, plus an application pipeline. An MCP server with 36 tools gives the whole app to an AI agent; every outward write waits for a preview and my explicit order. | Python, PyQt6, Chrome DevTools Protocol |
+| **EduApp** | Study app for the first school years: about 12,000 audio files and 770+ automated tests. | Flutter/Dart |
+| **LL Watcher** | Operations console for 4 services, 9 scheduled scripts and 12 programs, with self-healing restarts and a credential vault. | Python, PyQt6 |
+
+---
+
+### 🔧 Open source
+
+**MCP Servers**: extending Claude Desktop and Claude Code with custom integrations:
 
 | Repo | What it does | Stack |
 |------|-------------|-------|
 | [`flux-image-mcp`](https://github.com/ZZtopBR/flux-image-mcp) | AI image generation via FLUX.1-schnell | Python, FastMCP, HuggingFace |
-| [`video-tools-mcp`](https://github.com/ZZtopBR/video-tools-mcp) | Video processing — transcription, cutting, metadata | Python, Whisper, FFmpeg |
-| [`github-extended-mcp`](https://github.com/ZZtopBR/github-extended-mcp) | GitHub API gaps — gists, starring, profile, notifications | Python, FastMCP |
+| [`video-tools-mcp`](https://github.com/ZZtopBR/video-tools-mcp) | Video processing: transcription, cutting, metadata | Python, Whisper, FFmpeg |
+| [`github-extended-mcp`](https://github.com/ZZtopBR/github-extended-mcp) | GitHub API gaps: gists, starring, profile, notifications | Python, FastMCP |
 
-**Standalone Tools** — Production utilities:
+**Standalone Tools**:
 
 | Repo | What it does | Stack |
 |------|-------------|-------|
 | [`html-to-pdf-pipeline`](https://github.com/ZZtopBR/html-to-pdf-pipeline) | Pixel-perfect HTML→PDF with CSS page breaks, Mermaid.js, batch mode | Python, Playwright |
 
-**Gists** — Patterns and guides:
+**Gists**: patterns and guides:
 
 | Gist | Description |
 |------|-------------|
-| [`instagram-dm-mcp`](https://gist.github.com/ZZtopBR/d11c6c806954e7d14bdad539ac27c507) | Instagram DM server — FastMCP rewrite with lazy login and session auth |
-| [`mcp-server-hardening-guide`](https://gist.github.com/ZZtopBR/82553d609aa98369e414d9d4accf7734) | Production hardening checklist for MCP servers — 9 lessons from 25+ MCPs |
-| [`claude-desktop-config-template`](https://gist.github.com/ZZtopBR/5a739c65625dde43855bdadcecde1ca6) | Multi-MCP configuration template — 12+ server patterns |
-| [`playwright-pdf-recipes`](https://gist.github.com/ZZtopBR/a385514fd78681af8f692d098948870c) | HTML→PDF recipes — CSS page breaks, Mermaid.js, phone mockups, batch conversion |
+| [`instagram-dm-mcp`](https://gist.github.com/ZZtopBR/d11c6c806954e7d14bdad539ac27c507) | Instagram DM server: FastMCP rewrite with lazy login and session auth |
+| [`mcp-server-hardening-guide`](https://gist.github.com/ZZtopBR/82553d609aa98369e414d9d4accf7734) | Production hardening checklist for MCP servers: 9 lessons from 25+ MCPs |
+| [`claude-desktop-config-template`](https://gist.github.com/ZZtopBR/5a739c65625dde43855bdadcecde1ca6) | Multi-MCP configuration template: 12+ server patterns |
+| [`playwright-pdf-recipes`](https://gist.github.com/ZZtopBR/a385514fd78681af8f692d098948870c) | HTML→PDF recipes: CSS page breaks, Mermaid.js, phone mockups, batch conversion |
+
+---
+
+### 🧭 How I work
+
+- **Specification first:** one source of truth for every project.
+- **Tests as gates:** nothing counts as done until it is checked on the real target.
+- **Human + AI:** the agent builds, I decide, and every decision is recorded.
 
 ---
 
@@ -37,7 +58,7 @@ I design and ship MCP servers, data pipelines, and fullstack platforms — from 
 
 `Python` · `Node.js` · `Go` · `Flutter/Dart` · `TypeScript`
 
-`FastMCP` · `Flask` · `Playwright` · `FFmpeg` · `Whisper`
+`FastMCP` · `PyQt6` · `Flask` · `Playwright` · `FFmpeg` · `Whisper` · `Ollama`
 
 `AWS (EKS, Aurora, DynamoDB, S3, Lambda)` · `PostgreSQL` · `SQLite` · `Firebase`
 
