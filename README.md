@@ -21,6 +21,12 @@ Products in real use. The code is private; each one is described here.
 
 ### 🔧 Open source
 
+**AI pipelines**:
+
+| Repo | What it does | Stack |
+|------|-------------|-------|
+| [`job-email-triage`](https://github.com/ZZtopBR/job-email-triage) | Sorts job-application emails without guessing: rules first, two local LLMs for unclear cases, a human review queue for the rest; written reason for every rejection, due date for every request | Python, Ollama, Gmail API (read-only) |
+
 **MCP Servers**: extending Claude Desktop and Claude Code with custom integrations:
 
 | Repo | What it does | Stack |
