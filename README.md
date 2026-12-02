@@ -21,11 +21,12 @@ Products in real use. The code is private; each one is described here.
 
 ### 🔧 Open source
 
-**AI pipelines**:
+**AI pipelines and agent tooling**:
 
 | Repo | What it does | Stack |
 |------|-------------|-------|
 | [`job-email-triage`](https://github.com/ZZtopBR/job-email-triage) | Sorts job-application emails without guessing: rules first, two local LLMs for unclear cases, a human review queue for the rest; written reason for every rejection, due date for every request | Python, Ollama, Gmail API (read-only) |
+| [`agent-harness-kit`](https://github.com/ZZtopBR/agent-harness-kit) | A file-based memory for AI agents that work on the same project for months: `AGENTS.md`, templates for the log, decisions, troubleshooting, processes, index and resume, and 10 rules | Markdown, any coding agent |
 
 **MCP Servers**: extending Claude Desktop and Claude Code with custom integrations:
 
